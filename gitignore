@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Cached price data (downloaded via yfinance, keeps repo small)
+data/*.csv
+
+.DS_Store
